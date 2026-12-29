@@ -53,9 +53,13 @@ public class DataGenerators {
 
     @SubscribeEvent
     public static void onGatherData(GatherDataEvent.Client event) {
-        DataGenerator generator = event.getGenerator();
+        //? if >=26.4 {
+        event.addProvider(ModelGenerator::new);
+        //?} else {
+        /*DataGenerator generator = event.getGenerator();
 
         event.addProvider(new ModelGenerator(generator.getPackOutput()));
+        *///?}
     }
     //?} else if >=1.21.4 {
     /*@SubscribeEvent
