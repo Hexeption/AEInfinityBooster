@@ -3,4 +3,4 @@ plugins {
     id("gg.meza.stonecraft")
 }
 
-stonecutter active "26.3-neoforge" /* [SC] DO NOT EDIT */
+stonecutter active "26.4.1-neoforge" /* [SC] DO NOT EDIT */

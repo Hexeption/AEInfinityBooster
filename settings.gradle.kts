@@ -13,8 +13,8 @@ pluginManagement {
 
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-    id("gg.meza.stonecraft") version "1.14.5"
-    id("dev.kikugie.stonecutter") version "0.9.8"
+    id("gg.meza.stonecraft") version "1.15.15"
+    id("dev.kikugie.stonecutter") version "0.10.1"
 }
 
 stonecutter {
@@ -36,8 +36,9 @@ stonecutter {
         mc("26.1.2", "neoforge")
         mc("26.2", "neoforge")
         mc("26.3", "neoforge")
+        mc("26.4.1", "neoforge")
 
-        vcsVersion = "26.3-neoforge"
+        vcsVersion = "26.4.1-neoforge"
     }
     create(rootProject)
 }

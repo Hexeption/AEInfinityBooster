@@ -10,9 +10,15 @@ import uk.co.hexeption.aeinfinitybooster.AEInfinityBooster;
 import uk.co.hexeption.aeinfinitybooster.setup.ModItems;
 
 public class ModelGenerator extends ModelProvider {
+    //? if >=26.4 {
     public ModelGenerator(PackOutput output) {
+        super(output);
+    }
+    //?} else {
+    /*public ModelGenerator(PackOutput output) {
         super(output, AEInfinityBooster.MODID);
     }
+    *///?}
 
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
